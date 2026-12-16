@@ -1,4 +1,4 @@
-Official implementation from [GaoLab-BioAI](https://github.com/GaoLab-BioAI) ([GitHub Organization](https://github.com/GaoLab-BioAI)), Center for Immune Ageing and Rejuvenation, The First Affiliated Hospital of Chongqing Medical University.
+> Official implementation from **[GaoLab-BioAI](https://gaolab-bioai.github.io)** ([GitHub Organization](https://github.com/GaoLab-BioAI)), Center for Immune Ageing and Rejuvenation, The First Affiliated Hospital of Chongqing Medical University.
 
 # CellNura
 
